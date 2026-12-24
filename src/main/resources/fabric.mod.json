@@ -1,0 +1,32 @@
+{
+	"schemaVersion": 1,
+	"id": "rain_shelter",
+	"version": "${version}",
+	"name": "Rain Shelter",
+	"description": "Farm animals automatically seek cover under solid roofs (or trees as a fallback) when it rains, staying dry until the storm passes.",
+	"authors": [
+		"Bryan"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/rain-shelter",
+		"sources": "https://github.com/PenOfEnder/rain-shelter",
+		"issues": "https://github.com/PenOfEnder/rain-shelter/issues"
+	},
+	"license": "MIT",
+	"icon": "assets/rain_shelter/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.rainshelter.RainShelterMod"
+		]
+	},
+	"mixins": [
+		"rain_shelter.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": ">=26.4.1",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}
